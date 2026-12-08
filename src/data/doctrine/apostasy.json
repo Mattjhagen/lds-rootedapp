@@ -1,0 +1,104 @@
+{
+  "slug": "apostasy",
+  "title": "The Great Apostasy and Joseph Smith's Restoration Claims",
+  "status": "complete",
+  "overview": "LDS teaching holds that shortly after the death of the apostles, the Christian Church fell into a complete apostasy: the priesthood was lost, the gospel was corrupted, and the true Church ceased to exist on earth until Joseph Smith restored it in 1830. Historic Christianity rejects this claim, pointing to the continuous existence of the Church from the apostolic age to the present.",
+  "christian": {
+    "position": "The Church founded by Christ (Matthew 16:18) has existed continuously from the apostolic age to the present. While corruption, schism, and error have occurred, the gates of hell have not prevailed against the Church. The apostolic succession of bishops, the preservation of the Scriptures, and the ecumenical councils demonstrate continuity. The Protestant Reformation was a recovery of apostolic truth, not a new restoration of a lost gospel.",
+    "traditions": {
+      "catholic": "The Catholic Church traces its origins to the apostles through the succession of bishops. The See of Rome holds a primacy of honor and jurisdiction. The Church is indefectible (cannot fail in its essential mission) and infallible in its solemn definitions of faith and morals. The Great Apostasy claim is rejected as historically false and theologically impossible.",
+      "eastern_orthodox": "The Orthodox Church traces its origins to the apostles through the succession of bishops. The Church is the Body of Christ, and the gates of hell cannot prevail against it. The Great Apostasy claim is rejected as historically false. The schism of 1054 was a tragedy, not a sign of apostasy.",
+      "protestant": "The Reformation confessions affirm that the true Church exists wherever the Word is rightly preached and the sacraments are rightly administered (Augsburg VII). The visible Church may err, but the invisible Church (the elect) cannot fail. The Great Apostasy claim is rejected as historically false and incompatible with the promise of Matthew 16:18.",
+      "notes": "All three major streams of historic Christianity reject the claim of a total apostasy. The differences between them (papal primacy, Filioque, etc.) are real but do not negate the continuity of the Church."
+    },
+    "bible_refs": [
+      {
+        "id": "matt-16-18",
+        "book": "Matthew",
+        "chapter": 16,
+        "verse_start": 18,
+        "verse_end": 18,
+        "text": "And I say also unto thee, That thou art Peter, and upon this rock I will build my church; and the gates of hell shall not prevail against it.",
+        "source": "public-domain-kjv",
+        "attribution": "King James Version (public domain)"
+      },
+      {
+        "id": "matt-28-20",
+        "book": "Matthew",
+        "chapter": 28,
+        "verse_start": 20,
+        "verse_end": 20,
+        "text": "Teaching them to observe all things whatsoever I have commanded you: and, lo, I am with you alway, even unto the end of the world. Amen.",
+        "source": "public-domain-kjv",
+        "attribution": "King James Version (public domain)"
+      },
+      {
+        "id": "eph-5-25-27",
+        "book": "Ephesians",
+        "chapter": 5,
+        "verse_start": 25,
+        "verse_end": 27,
+        "text": "Husbands, love your wives, even as Christ also loved the church, and gave himself for it; That he might sanctify and cleanse it with the washing of water by the word, That he might present it to himself a glorious church, not having spot, or wrinkle, or any such thing; but that it should be holy and without blemish.",
+        "source": "public-domain-kjv",
+        "attribution": "King James Version (public domain)"
+      }
+    ],
+    "historical": "The claim of a total apostasy is not found in the early Church Fathers. The Protestant Reformers (Luther, Calvin, Zwingli) did not claim that the Church had ceased to exist; they claimed that it had been corrupted and needed reform. The idea of a total apostasy requiring a complete restoration is a distinctive of the LDS movement and is not shared by any historic Christian tradition.",
+    "footnotes": ["nicene-creed-381", "athanasian-creed"]
+  },
+  "lds": {
+    "position": "Shortly after the death of the apostles, the Christian Church fell into apostasy. The priesthood keys were lost, the gospel was corrupted by Greek philosophy and pagan practices, and the true Church ceased to exist. Joseph Smith was called as a prophet to restore the true gospel, the priesthood, and the Church of Jesus Christ. The First Vision (1820) and the organization of the Church (1830) mark the beginning of the Restoration.",
+    "canonical_refs": [
+      {
+        "id": "js-history-1-18-19",
+        "work": "Pearl of Great Price",
+        "reference": "Joseph Smith—History 1:18-19",
+        "text": "My object in going to inquire of the Lord was to know which of all the sects was right, that I might know which to join. No sooner, therefore, did I get possession of myself, so as to be able to speak, than I asked the Personages who stood above me in the light, which of all the sects was right (for at this time it had never entered into my heart that all were wrong)—and which I should join. I was answered that I must join none of them, for they were all wrong; and the Personage who addressed me said that all their creeds were an abomination in his sight; that those professors were all corrupt; that: 'they draw near to me with their lips, but their hearts are far from me, they teach for doctrines the commandments of men, having a form of godliness, but they deny the power thereof.'",
+        "source_url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/js-h/1?lang=eng&id=18-19#p18",
+        "edition": "2013"
+      },
+      {
+        "id": "1-nephi-13-26-29",
+        "work": "Book of Mormon",
+        "reference": "1 Nephi 13:26-29",
+        "text": "And after they go forth by the hand of the twelve apostles of the Lamb, from the Jews unto the Gentiles, thou seest the formation of that great and abominable church, which is most abominable above all other churches; which slayeth the saints of God, yea, and tortureth them and bindeth them down, and yoketh them with a yoke of iron, and bringeth them down into captivity. And it came to pass that I saw among the Gentiles the formation of a great church. And the angel said unto me: Behold the formation of a church which is most abominable above all other churches, which slayeth the saints of God, yea, and tortureth them and bindeth them down, and yoketh them with a yoke of iron, and bringeth them down into captivity. And it came to pass that I beheld this great and abominable church; and I saw the devil that he was the founder of it. And I also saw gold, and silver, and silks, and scarlets, and fine-twined linen, and all manner of precious clothing; and I saw many harlots. And the angel spake unto me, saying: Behold the gold, and the silver, and the silks, and the scarlets, and the fine-twined linen, and the precious clothing, and the harlots, are the desires of this great and abominable church. And also for the praise of the world do they destroy the saints of God, and bring them down into captivity.",
+        "source_url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/13?lang=eng&id=26-29#p26",
+        "edition": "2013"
+      }
+    ],
+    "official_sources": ["lds-js-history-1-18-19", "lds-1-nephi-13-26-29", "lds-gospel-principles-2009"],
+    "footnotes": ["js-history-1-17", "lds-godhead-1995"]
+  },
+  "highlights": [
+    {
+      "type": "contradict",
+      "color": "red",
+      "label": "Direct contradiction on the continuity of the Church",
+      "explanation": "Matthew 16:18 states that 'the gates of hell shall not prevail against' the Church. Matthew 28:20 records Jesus' promise to be with his disciples 'even unto the end of the world.' LDS teaching holds that the Church ceased to exist for nearly 1,800 years. These are mutually exclusive claims about whether Christ's promise to his Church was fulfilled or failed.",
+      "refs": ["matt-16-18", "matt-28-20", "js-history-1-18-19"]
+    },
+    {
+      "type": "diff",
+      "color": "orange",
+      "label": "Significant difference on the identity of the 'great and abominable church'",
+      "explanation": "1 Nephi 13:26-29 describes a 'great and abominable church' that removed 'plain and precious truths' from the Bible. Historic Christian interpretation identifies this with various corruptions and heresies but does not see it as a total apostasy requiring a complete restoration. LDS interpretation sees this as a prophecy of the post-apostolic Church's corruption.",
+      "refs": ["1-nephi-13-26-29"]
+    },
+    {
+      "type": "additional",
+      "color": "blue",
+      "label": "Additional revelation on the First Vision",
+      "explanation": "The claim that God the Father and Jesus Christ appeared to Joseph Smith in 1820 and told him that all existing churches were wrong is not found in the biblical canon. This account appears in Joseph Smith—History and is presented as additional revelation.",
+      "refs": ["js-history-1-18-19"]
+    }
+  ],
+  "disagreements": [
+    "Whether the Church founded by Christ has existed continuously or ceased to exist",
+    "Whether the 'great and abominable church' refers to the post-apostolic Church or to specific corruptions",
+    "Whether Joseph Smith's First Vision is a true revelation or a false claim",
+    "Whether the Restoration of 1830 is a fulfillment of biblical prophecy or a new movement"
+  ],
+  "strongest_christian": "The historical record demonstrates continuous Christian worship, baptism, and the celebration of the Lord's Supper from the 1st century to the present. The writings of the Church Fathers (Ignatius, Irenaeus, Justin Martyr, Tertullian, Cyprian, Athanasius, Augustine) demonstrate continuity of doctrine and practice. The ecumenical councils (Nicaea 325, Constantinople 381, Ephesus 431, Chalcedon 451) demonstrate the Church's ability to define and defend the faith. The claim of a total apostasy requires the dismissal of this entire historical record as corrupt.",
+  "strongest_lds": "The Book of Mormon (1 Nephi 13) and Joseph Smith—History (1:18-19) contain explicit statements that the post-apostolic Church was in apostasy. These are presented as additional revelation. The historical evidence for corruption, schism, and doctrinal development in the early Church is cited as confirmation of the apostasy narrative. The Restoration is seen as the fulfillment of biblical prophecy concerning the 'restitution of all things' (Acts 3:21).",
+  "unanswered": "If the Church ceased to exist, how did the Bible survive? If the priesthood was lost, how were valid baptisms performed for 1,800 years? If the gospel was corrupted, how did the early Church Fathers defend the deity of Christ and the Trinity against Arianism and other heresies? These questions are acknowledged in LDS thought but do not have settled answers in official teaching."
+}

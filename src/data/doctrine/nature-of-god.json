@@ -1,0 +1,176 @@
+{
+  "slug": "nature-of-god",
+  "title": "The Nature of God: Trinity vs. LDS Godhead",
+  "status": "complete",
+  "overview": "Historic Christianity confesses one eternal, uncreated God who exists as three co-equal, co-eternal Persons: Father, Son, and Holy Spirit. The LDS Church teaches that the Father, Son, and Holy Ghost are three distinct beings, united in purpose but not in substance or essence, and that God the Father is an exalted man with a physical body who was once as we are.",
+  "christian": {
+    "position": "There is one God (Deuteronomy 6:4; Isaiah 45:5-6), eternally existing in three Persons who share the same divine essence (homoousios). The Father is unbegotten, the Son eternally begotten of the Father, the Spirit proceeding from the Father (and from the Son in Western tradition). God is spirit (John 4:24), invisible, immutable, and has no physical body. The Trinity is not three gods but one God in three Persons.",
+    "traditions": {
+      "catholic": "The Nicene-Constantinopolitan Creed (381) defines the faith: 'We believe in one God, the Father Almighty... and in one Lord Jesus Christ, the only-begotten Son of God... and in the Holy Spirit, the Lord and Giver of life, who proceeds from the Father and the Son.' The Fourth Lateran Council (1215) and the Athanasian Creed further articulate that the three Persons are consubstantial and co-equal.",
+      "eastern_orthodox": "The Nicene Creed without the Filioque clause. The Father is the sole source (monarchia) of the Son and the Spirit. The three Persons share one essence (ousia) but are distinct hypostases. God remains utterly transcendent; the essence of God is unknowable, while the uncreated energies of God can be participated in by grace (Palamite distinction).",
+      "protestant": "The Reformation inherited the Nicene and Athanasian Creeds. The 39 Articles (Anglican), Westminster Confession (Presbyterian), and Augsburg Confession (Lutheran) all affirm the Trinity as defined at Nicaea and Constantinople. Modern evangelical statements (e.g., the 1978 Chicago Statement on Biblical Inerrancy, the Lausanne Covenant) continue this confession. Some Oneness Pentecostals reject the Trinity in favor of modalism, but this is a minority position rejected by historic Protestantism.",
+      "notes": "All three major streams of historic Christianity (Catholic, Eastern Orthodox, Protestant) confess the same Nicene Trinity. Differences exist on the Filioque, the monarchy of the Father, and the precise language of procession, but the core affirmation—one God in three co-equal Persons—is universal."
+    },
+    "bible_refs": [
+      {
+        "id": "deut-6-4",
+        "book": "Deuteronomy",
+        "chapter": 6,
+        "verse_start": 4,
+        "verse_end": 4,
+        "text": "Hear, O Israel: The LORD our God, the LORD is one.",
+        "source": "public-domain-kjv",
+        "attribution": "King James Version (public domain)"
+      },
+      {
+        "id": "isa-45-5",
+        "book": "Isaiah",
+        "chapter": 45,
+        "verse_start": 5,
+        "verse_end": 6,
+        "text": "I am the LORD, and there is none else, there is no God beside me... That they may know from the rising of the sun, and from the west, that there is none beside me. I am the LORD, and there is none else.",
+        "source": "public-domain-kjv",
+        "attribution": "King James Version (public domain)"
+      },
+      {
+        "id": "john-4-24",
+        "book": "John",
+        "chapter": 4,
+        "verse_start": 24,
+        "verse_end": 24,
+        "text": "God is a Spirit: and they that worship him must worship him in spirit and in truth.",
+        "source": "public-domain-kjv",
+        "attribution": "King James Version (public domain)"
+      },
+      {
+        "id": "john-1-1",
+        "book": "John",
+        "chapter": 1,
+        "verse_start": 1,
+        "verse_end": 1,
+        "text": "In the beginning was the Word, and the Word was with God, and the Word was God.",
+        "source": "public-domain-kjv",
+        "attribution": "King James Version (public domain)"
+      },
+      {
+        "id": "col-1-15-17",
+        "book": "Colossians",
+        "chapter": 1,
+        "verse_start": 15,
+        "verse_end": 17,
+        "text": "Who is the image of the invisible God, the firstborn of every creature: For by him were all things created, that are in heaven, and that are in earth, visible and invisible, whether they be thrones, or dominions, or principalities, or powers: all things were created by him, and for him: And he is before all things, and by him all things consist.",
+        "source": "public-domain-kjv",
+        "attribution": "King James Version (public domain)"
+      },
+      {
+        "id": "matt-28-19",
+        "book": "Matthew",
+        "chapter": 28,
+        "verse_start": 19,
+        "verse_end": 19,
+        "text": "Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost.",
+        "source": "public-domain-kjv",
+        "attribution": "King James Version (public domain)"
+      },
+      {
+        "id": "2-cor-13-14",
+        "book": "2 Corinthians",
+        "chapter": 13,
+        "verse_start": 14,
+        "verse_end": 14,
+        "text": "The grace of the Lord Jesus Christ, and the love of God, and the communion of the Holy Ghost, be with you all. Amen.",
+        "source": "public-domain-kjv",
+        "attribution": "King James Version (public domain)"
+      }
+    ],
+    "historical": "The doctrine of the Trinity was formally articulated at the Council of Nicaea (325) in response to Arianism, which taught that the Son was created and not of the same substance as the Father. The Council of Constantinople (381) expanded the creed to include the Holy Spirit. The Athanasian Creed (late 5th–early 6th century) provides the most explicit statement of the Trinity in Western Christianity. The Cappadocian Fathers (Basil the Great, Gregory of Nazianzus, Gregory of Nyssa) developed the distinction between ousia (essence) and hypostasis (person). Augustine's De Trinitate (c. 400–416) remains the foundational Western treatment. The Filioque clause was added in the West by the 6th century and became a point of division with the East, formalized in the Great Schism of 1054.",
+    "footnotes": ["nicene-creed-381", "athanasian-creed", "augustine-trinity", "chalcedon-451"]
+  },
+  "lds": {
+    "position": "The Father, Son, and Holy Ghost are three distinct beings, separate in substance and personhood, but united in purpose and will. God the Father has a physical body of flesh and bones as tangible as man's (D&C 130:22). He is an exalted man who progressed from a mortal state to godhood. Jesus Christ is the literal firstborn spirit son of the Father and the Only Begotten in the flesh. The Holy Ghost is a personage of spirit. Together they constitute the Godhead, not a single ontological being. Humans are also literal spirit children of heavenly parents and may progress to become like God.",
+    "canonical_refs": [
+      {
+        "id": "dc-130-22",
+        "work": "Doctrine and Covenants",
+        "reference": "D&C 130:22",
+        "text": "The Father has a body of flesh and bones as tangible as man's; the Son also; but the Holy Ghost has not a body of flesh and bones, but is a personage of Spirit. Were it not so, the Holy Ghost could not dwell in us.",
+        "source_url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/130?lang=eng&id=22#p22",
+        "edition": "2013"
+      },
+      {
+        "id": "dc-131-7-8",
+        "work": "Doctrine and Covenants",
+        "reference": "D&C 131:7-8",
+        "text": "There is no such thing as immaterial matter. All spirit is matter, but it is more fine or pure, and can only be discerned by purer eyes; We cannot see it; but when our bodies are purified we shall see that it is all matter.",
+        "source_url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/131?lang=eng&id=7-8#p7",
+        "edition": "2013"
+      },
+      {
+        "id": "mosiah-15-1-4",
+        "work": "Book of Mormon",
+        "reference": "Mosiah 15:1-4",
+        "text": "And now Abinadi said unto them: I would that ye should understand that God himself shall come down among the children of men, and shall redeem his people. And because he dwelleth in flesh he shall be called the Son of God, and having subjected the flesh to the will of the Father, being the Father and the Son—The Father, because he was conceived by the power of God; and the Son, because of the flesh; thus becoming the Father and Son—And they are one God, yea, the very Eternal Father of heaven and of earth.",
+        "source_url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/15?lang=eng&id=1-4#p1",
+        "edition": "2013"
+      },
+      {
+        "id": "abraham-3-22-24",
+        "work": "Pearl of Great Price",
+        "reference": "Abraham 3:22-24",
+        "text": "Now the Lord had shown unto me, Abraham, the intelligences that were organized before the world was; and among all these there were many of the noble and great ones; And God saw these souls that they were good, and he stood in the midst of them, and he said: These I will make my rulers; for he stood among those that were spirits, and he saw that they were good; and he said unto me: Abraham, thou art one of them; thou wast chosen before thou wast born. And there stood one among them that was like unto God, and he said unto those who were with him: We will go down, for there is space there, and we will take of these materials, and we will make an earth whereon these may dwell;",
+        "source_url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/3?lang=eng&id=22-24#p22",
+        "edition": "2013"
+      },
+      {
+        "id": "dc-93-21-23",
+        "work": "Doctrine and Covenants",
+        "reference": "D&C 93:21-23",
+        "text": "And now, verily I say unto you, I was in the beginning with the Father, and am the Firstborn; And all those who are begotten through me are partakers of the glory of the same, and are the church of the Firstborn. Ye were also in the beginning with the Father; that which is Spirit, even the Spirit of truth;",
+        "source_url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/93?lang=eng&id=21-23#p21",
+        "edition": "2013"
+      }
+    ],
+    "official_sources": ["lds-godhead-1995", "lds-kg-2007", "lds-topical-guide-god", "lds-bd-godhead"],
+    "footnotes": ["lds-godhead-1995", "lds-kg-2007", "lds-topical-guide-god", "lds-bd-godhead", "lds-dc-130-22"]
+  },
+  "highlights": [
+    {
+      "type": "contradict",
+      "color": "red",
+      "label": "Direct doctrinal contradiction on the nature of God",
+      "explanation": "Historic Christianity confesses one God in three Persons sharing one essence. LDS teaching holds three distinct beings united only in purpose. These are not merely different wordings or interpretations; they are mutually exclusive ontological claims. One cannot affirm both without redefining 'God' or 'one.'",
+      "refs": ["deut-6-4", "isa-45-5", "dc-130-22"]
+    },
+    {
+      "type": "diff",
+      "color": "orange",
+      "label": "Significant theological difference on embodiment",
+      "explanation": "John 4:24 states 'God is a Spirit.' D&C 130:22 states the Father has a body of flesh and bones. This is not a translation difference but a direct contradiction on whether God has a physical body. Historic Christianity has consistently taught divine incorporeality; LDS teaching explicitly affirms corporeality.",
+      "refs": ["john-4-24", "dc-130-22"]
+    },
+    {
+      "type": "additional",
+      "color": "blue",
+      "label": "Additional revelation not found in biblical canon",
+      "explanation": "The teaching that God the Father was once a man who progressed to godhood, and that humans are literal spirit children with the potential to become gods, is not found in the 66-book Protestant canon. These doctrines appear in D&C 130:22, Abraham 3, and later LDS teaching (e.g., 'As man now is, God once was; as God now is, man may be').",
+      "refs": ["dc-130-22", "abraham-3-22-24"]
+    },
+    {
+      "type": "interpret",
+      "color": "yellow",
+      "label": "Interpretive difference on 'oneness'",
+      "explanation": "John 17:21-23 records Jesus praying that his disciples 'may be one, even as we are one.' LDS interpretation takes this as evidence that the Father and Son are one in purpose, not essence. Historic Christian interpretation sees this as a prayer for unity among believers modeled on the intra-Trinitarian unity of essence and love, not as a denial of shared essence.",
+      "refs": ["john-17-21"]
+    }
+  ],
+  "disagreements": [
+    "Whether God is one being or three beings united in purpose",
+    "Whether God has a physical body",
+    "Whether God is eternally God or progressed from a mortal state",
+    "Whether humans are creations or literal offspring of God",
+    "Whether the Trinity is a biblical doctrine or a post-biblical development"
+  ],
+  "strongest_christian": "The Shema (Deuteronomy 6:4) and Isaiah's repeated declarations that there is no God beside YHWH (Isaiah 45:5-6, 21-22) are incompatible with a plurality of gods or with the idea that the Father progressed from a lesser state. The consistent biblical testimony that God is spirit (John 4:24; Luke 24:39; 1 Timothy 1:17; 6:16) and invisible (Colossians 1:15; 1 Timothy 1:17; Hebrews 11:27) precludes a physical body. The New Testament applies divine attributes and worship to Jesus (John 1:1-3; Colossians 1:15-17; Hebrews 1:3, 8-12; Revelation 5:12-14) while distinguishing him from the Father, which is only coherent within a Trinitarian framework. The early Church's universal rejection of Arianism (which taught the Son was created) and its affirmation of the Nicene homoousios reflects the apostolic faith, not a later corruption.",
+  "strongest_lds": "Joseph Smith claimed a direct vision of the Father and Son as two distinct personages (JS-H 1:17). The Book of Mormon contains passages that distinguish the Father and Son as separate beings while affirming their unity in purpose (Mosiah 15:1-4; 3 Nephi 11:7-11). The Doctrine and Covenants explicitly states that the Father has a body of flesh and bones (D&C 130:22). These are presented as modern revelation correcting or clarifying the biblical record, which LDS teaching holds has been corrupted through the Great Apostasy. The concept of eternal progression and exaltation is seen as restoring the 'plain and precious truths' that were lost (1 Nephi 13:26-29).",
+  "unanswered": "If God the Father has a physical body, how does this relate to the biblical statements that 'no man hath seen God at any time' (John 1:18; 1 John 4:12) and that God 'dwells in unapproachable light, whom no one has ever seen or can see' (1 Timothy 6:16)? If the Father progressed from a mortal state, what was his status before that progression, and how does this avoid an infinite regress of gods? These questions are acknowledged in LDS thought but do not have settled answers in official teaching."
+}

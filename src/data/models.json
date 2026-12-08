@@ -1,0 +1,86 @@
+{
+  "version": "0.1.0",
+  "description": "Core data models for LDS Rooted comparative theology application",
+  "models": {
+    "scripture_passage": {
+      "description": "A biblical passage with translation variants and source attribution",
+      "fields": {
+        "id": "string (unique)",
+        "book": "string (canonical name)",
+        "chapter": "number",
+        "verse_start": "number",
+        "verse_end": "number | null",
+        "text": "string (primary translation, KJV)",
+        "text_esv": "string | null (short public excerpt)",
+        "text_hebrew": "string | null (transliterated where relevant)",
+        "text_greek": "string | null (transliterated where relevant)",
+        "source": "string (e.g., 'public-domain-kjv', 'esv-2016-short-excerpt')",
+        "attribution": "string (required for non-KJV)",
+        "url": "string | null"
+      }
+    },
+    "lds_passage": {
+      "description": "A passage from LDS canonical works or official publications",
+      "fields": {
+        "id": "string (unique)",
+        "work": "string (Book of Mormon | Doctrine and Covenants | Pearl of Great Price | Bible | Topical Guide | Bible Dictionary)",
+        "reference": "string (e.g., 'Moroni 10:4-5' or 'D&C 130:22')",
+        "text": "string (short quotation)",
+        "note": "string | null (context or explanation)",
+        "source_url": "string (churchofjesuschrist.org link)",
+        "edition": "string | null (e.g., '2013 edition')"
+      }
+    },
+    "doctrine_topic": {
+      "description": "A theological comparison module",
+      "fields": {
+        "slug": "string (kebab-case)",
+        "title": "string",
+        "status": "string (complete | research | placeholder)",
+        "overview": "string (concise summary)",
+        "christian": {
+          "position": "string",
+          "traditions": "object (catholic | eastern_orthodox | protestant | notes)",
+          "bible_refs": "array of scripture_passage ids",
+          "historical": "string (development summary)",
+          "footnotes": "array of citation ids"
+        },
+        "lds": {
+          "position": "string",
+          "canonical_refs": "array of lds_passage ids",
+          "official_sources": "array of citation ids",
+          "footnotes": "array of citation ids"
+        },
+        "highlights": "array of highlight objects",
+        "disagreements": "array of strings",
+        "strongest_christian": "string",
+        "strongest_lds": "string",
+        "unanswered": "string | null"
+      }
+    },
+    "citation": {
+      "description": "Traceable source with confidence and primary/secondary classification",
+      "fields": {
+        "id": "string (unique)",
+        "kind": "string (scripture | creed | lds-official | patristic | academic | church-document)",
+        "source": "string (publication or author)",
+        "quote": "string (exact excerpt)",
+        "url": "string | null",
+        "date": "string | null (publication or composition)",
+        "confidence": "number (0.0-1.0)",
+        "primary": "boolean (true if primary source)",
+        "context": "string | null"
+      }
+    },
+    "highlight": {
+      "description": "Color-coded theological comparison marker with explanation",
+      "fields": {
+        "type": "string (agree | interpret | diff | contradict | additional)",
+        "color": "string (green | yellow | orange | red | blue)",
+        "label": "string (short human label)",
+        "explanation": "string (why this classification)",
+        "refs": "array of mixed scripture/lds ids"
+      }
+    }
+  }
+}

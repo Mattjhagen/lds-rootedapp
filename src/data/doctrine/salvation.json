@@ -1,0 +1,122 @@
+{
+  "slug": "salvation",
+  "title": "Salvation: Grace, Works, Ordinances, and Exaltation",
+  "status": "complete",
+  "overview": "Historic Christianity teaches salvation by grace through faith in Christ alone, received as a gift, not earned by works. LDS teaching holds that salvation requires faith, repentance, baptism, and enduring obedience, and that the highest degree of glory (exaltation) requires temple ordinances and celestial marriage.",
+  "christian": {
+    "position": "Salvation is by grace alone (sola gratia), through faith alone (sola fide), in Christ alone (solus Christus). Works are the fruit of salvation, not its cause (Ephesians 2:8-10). Baptism is a sign and seal of the covenant, not a meritorious work. The believer is justified (declared righteous) by faith and sanctified (made holy) by the Spirit. Eternal life is a gift, not a reward earned by obedience.",
+    "traditions": {
+      "catholic": "Salvation is by grace, but grace works through faith and love (fides caritate formata). The Council of Trent (1547) condemned the idea that faith alone justifies without works of love. The sacraments (especially baptism and penance) are means of grace. Justification is a process of being made righteous, not merely declared righteous.",
+      "eastern_orthodox": "Salvation is theosis: union with God by grace. Faith and works are inseparable. Baptism and chrismation initiate the believer into the life of the Church. The sacraments (mysteries) are means of participating in the uncreated energies of God. Salvation is synergistic: God initiates, man cooperates.",
+      "protestant": "The Reformation confessions (Augsburg V, Westminster XI, 39 Articles XI) affirm justification by faith alone. Works are necessary as evidence of living faith (James 2:14-26) but do not contribute to justification. Baptism is a sign and seal, not a cause of regeneration. The believer is simul justus et peccator (simultaneously righteous and sinner).",
+      "notes": "The Catholic-Eastern Orthodox-Protestant divide on justification is real and significant. However, all three traditions agree that salvation is by grace and that works without faith are dead."
+    },
+    "bible_refs": [
+      {
+        "id": "eph-2-8-9",
+        "book": "Ephesians",
+        "chapter": 2,
+        "verse_start": 8,
+        "verse_end": 9,
+        "text": "For by grace are ye saved through faith; and that not of yourselves: it is the gift of God: Not of works, lest any man should boast.",
+        "source": "public-domain-kjv",
+        "attribution": "King James Version (public domain)"
+      },
+      {
+        "id": "rom-3-28",
+        "book": "Romans",
+        "chapter": 3,
+        "verse_start": 28,
+        "verse_end": 28,
+        "text": "Therefore we conclude that a man is justified by faith without the deeds of the law.",
+        "source": "public-domain-kjv",
+        "attribution": "King James Version (public domain)"
+      },
+      {
+        "id": "gal-2-16",
+        "book": "Galatians",
+        "chapter": 2,
+        "verse_start": 16,
+        "verse_end": 16,
+        "text": "Knowing that a man is not justified by the works of the law, but by the faith of Jesus Christ, even we have believed in Jesus Christ, that we might be justified by the faith of Christ, and not by the works of the law: for by the works of the law shall no flesh be justified.",
+        "source": "public-domain-kjv",
+        "attribution": "King James Version (public domain)"
+      },
+      {
+        "id": "titus-3-5",
+        "book": "Titus",
+        "chapter": 3,
+        "verse_start": 5,
+        "verse_end": 5,
+        "text": "Not by works of righteousness which we have done, but according to his mercy he saved us, by the washing of regeneration, and renewing of the Holy Ghost;",
+        "source": "public-domain-kjv",
+        "attribution": "King James Version (public domain)"
+      }
+    ],
+    "historical": "The Protestant Reformation was precipitated by the debate over indulgences and the relationship between faith and works. Luther's 95 Theses (1517) and his commentary on Galatians (1535) articulated sola fide. The Council of Trent (1545-1563) responded with a sacramental and synergistic view of justification. The Joint Declaration on the Doctrine of Justification (1999) between the Lutheran World Federation and the Catholic Church sought to clarify remaining differences.",
+    "footnotes": ["athanasian-creed", "nicene-creed-381"]
+  },
+  "lds": {
+    "position": "Salvation requires faith in Jesus Christ, repentance, baptism by proper authority, receiving the Holy Ghost, and enduring to the end in obedience to the commandments. The highest degree of glory (exaltation) requires additional temple ordinances, including celestial marriage. Grace is necessary but not sufficient; works of obedience are required for exaltation. 'We are saved by grace after all we can do' (2 Nephi 25:23).",
+    "canonical_refs": [
+      {
+        "id": "2-nephi-25-23",
+        "work": "Book of Mormon",
+        "reference": "2 Nephi 25:23",
+        "text": "For we labor diligently to write, to persuade our children, and also our brethren, to believe in Christ, and to be reconciled to God; for we know that it is by grace that we are saved, after all we can do.",
+        "source_url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/25?lang=eng&id=23#p23",
+        "edition": "2013"
+      },
+      {
+        "id": "dc-20-37",
+        "work": "Doctrine and Covenants",
+        "reference": "D&C 20:37",
+        "text": "And again, by way of commandment to the church concerning the manner of baptism... All those who humble themselves before God, and desire to be baptized, and come forth with broken hearts and contrite spirits, and witness before the church that they have truly repented of all their sins, and are willing to take upon them the name of Jesus Christ, having a determination to serve him to the end, and truly manifest by their works that they have received of the Spirit of Christ unto the remission of their sins, shall be received by baptism into his church.",
+        "source_url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/20?lang=eng&id=37#p37",
+        "edition": "2013"
+      },
+      {
+        "id": "dc-131-1-4",
+        "work": "Doctrine and Covenants",
+        "reference": "D&C 131:1-4",
+        "text": "In the celestial glory there are three heavens or degrees; And in order to obtain the highest, a man must enter into this order of the priesthood [meaning the new and everlasting covenant of marriage]; And if he does not, he cannot obtain it. He may enter into the other, but that is the end of his kingdom; he cannot have an increase.",
+        "source_url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/131?lang=eng&id=1-4#p1",
+        "edition": "2013"
+      }
+    ],
+    "official_sources": ["lds-plan-of-salvation-2000", "lds-kg-2007", "lds-topical-guide-salvation"],
+    "footnotes": ["lds-dc-130-22", "lds-kg-2007"]
+  },
+  "highlights": [
+    {
+      "type": "contradict",
+      "color": "red",
+      "label": "Direct contradiction on the sufficiency of grace",
+      "explanation": "Ephesians 2:8-9 states salvation is 'not of works, lest any man should boast.' 2 Nephi 25:23 states 'it is by grace that we are saved, after all we can do.' These are not merely different emphases; they are mutually exclusive claims about whether human works are a condition of salvation or a fruit of it.",
+      "refs": ["eph-2-8-9", "2-nephi-25-23"]
+    },
+    {
+      "type": "diff",
+      "color": "orange",
+      "label": "Significant difference on the necessity of ordinances",
+      "explanation": "Historic Christianity affirms that baptism is a sign and seal of the covenant but does not teach that specific temple ordinances are required for the highest degree of glory. LDS teaching holds that celestial marriage (D&C 131:1-4) is required for exaltation. This is not a difference of interpretation but a difference in the content of the gospel message.",
+      "refs": ["dc-131-1-4"]
+    },
+    {
+      "type": "additional",
+      "color": "blue",
+      "label": "Additional revelation on degrees of glory",
+      "explanation": "The doctrine of three degrees of glory (celestial, terrestrial, telestial) is not found in the biblical canon. It appears in D&C 76 and is presented as additional revelation given to Joseph Smith and Sidney Rigdon in 1832.",
+      "refs": ["dc-76"]
+    }
+  ],
+  "disagreements": [
+    "Whether salvation is by grace alone or requires works of obedience",
+    "Whether baptism is a sign or a cause of regeneration",
+    "Whether temple ordinances are required for exaltation",
+    "Whether 'after all we can do' contradicts 'not of works'"
+  ],
+  "strongest_christian": "The repeated biblical insistence that salvation is 'not of works' (Ephesians 2:9; Titus 3:5; Romans 3:28; Galatians 2:16) is incompatible with any system that makes human obedience a condition of final salvation. The thief on the cross (Luke 23:43) received the promise of paradise without baptism, temple ordinances, or enduring obedience. The gospel is the announcement of what God has done in Christ, not a new law to be obeyed.",
+  "strongest_lds": "The Book of Mormon and Doctrine and Covenants contain explicit commands to be baptized (2 Nephi 9:23; D&C 20:37) and to endure to the end (2 Nephi 31:20). These are presented as additional revelation clarifying the biblical record. The three degrees of glory (D&C 76) provide a more complete picture of the afterlife than the binary heaven/hell of traditional Christianity.",
+  "unanswered": "If salvation requires 'all we can do,' how much is 'all'? If a person dies having done less than they could have, is their salvation in jeopardy? If grace is sufficient to cover what we cannot do, why is 'all we can do' required?"
+}

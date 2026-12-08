@@ -1,0 +1,36 @@
+{
+  "name": "lds-rootedapp",
+  "version": "0.1.0",
+  "description": "Comparative Scripture study application examining historic Christianity and LDS theology — lds.rootedapp.space",
+  "main": "public/index.html",
+  "scripts": {
+    "start": "http-server public -p 3015 -c-1",
+    "dev": "http-server public -p 3015 -c-1",
+    "test": "node tests/validate.js",
+    "validate": "node tests/validate.js",
+    "build": "echo 'Static site — no build step required'"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mattjhagen/lds-rootedapp.git"
+  },
+  "keywords": [
+    "lds",
+    "mormon",
+    "christianity",
+    "theology",
+    "scripture",
+    "comparison",
+    "bible",
+    "book-of-mormon"
+  ],
+  "author": "Matt Hagen",
+  "license": "All Rights Reserved",
+  "bugs": {
+    "url": "https://github.com/Mattjhagen/lds-rootedapp/issues"
+  },
+  "homepage": "https://lds.rootedapp.space",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "slug": "jesus-christ",
+  "title": "Jesus Christ: Eternal Deity and Relationship to the Father",
+  "status": "complete",
+  "overview": "Historic Christianity confesses Jesus Christ as the eternal, uncreated Son of God, of one substance with the Father, who became incarnate for our salvation. LDS teaching holds that Jesus is the literal firstborn spirit son of the Father, the Only Begotten in the flesh, and that he progressed to become like the Father through obedience and exaltation.",
+  "christian": {
+    "position": "Jesus Christ is the eternal Word (Logos) who was with God and was God from the beginning (John 1:1-3). He is begotten of the Father before all ages, not created. In the incarnation, the Son assumed a human nature without ceasing to be God (hypostatic union). He is fully God and fully man, one Person in two natures. His deity is affirmed by the application of divine names, attributes, and worship to him in the New Testament.",
+    "traditions": {
+      "catholic": "The Nicene Creed affirms the Son as 'begotten, not made, consubstantial with the Father.' The Council of Chalcedon (451) defines the two natures in one Person. The Athanasian Creed states that Christ is 'God and man... perfect God and perfect man.' The incarnation is a mystery of the faith, not a change in the divine nature.",
+      "eastern_orthodox": "The Son is eternally begotten of the Father (monogenes). The incarnation is theosis: God became man that man might become god by grace. The two natures remain distinct but united in the one hypostasis of the Word. Icons of Christ are venerated because the incarnation made the invisible God visible.",
+      "protestant": "The Reformation confessions (Augsburg, Westminster, 39 Articles) affirm the Nicene and Chalcedonian definitions. The eternal generation of the Son is taught in the classical Reformed confessions. Modern evangelical statements (e.g., the 2017 Nashville Statement, the Cambridge Declaration) continue this confession. Some contemporary evangelicals question eternal generation, but this is a minority view.",
+      "notes": "All historic Christian traditions affirm the full deity and eternal pre-existence of Christ. The difference between 'begotten' and 'created' was the central issue at Nicaea."
+    },
+    "bible_refs": [
+      {
+        "id": "john-1-1-3",
+        "book": "John",
+        "chapter": 1,
+        "verse_start": 1,
+        "verse_end": 3,
+        "text": "In the beginning was the Word, and the Word was with God, and the Word was God. The same was in the beginning with God. All things were made by him; and without him was not any thing made that was made.",
+        "source": "public-domain-kjv",
+        "attribution": "King James Version (public domain)"
+      },
+      {
+        "id": "col-1-15-17",
+        "book": "Colossians",
+        "chapter": 1,
+        "verse_start": 15,
+        "verse_end": 17,
+        "text": "Who is the image of the invisible God, the firstborn of every creature: For by him were all things created, that are in heaven, and that are in earth, visible and invisible... And he is before all things, and by him all things consist.",
+        "source": "public-domain-kjv",
+        "attribution": "King James Version (public domain)"
+      },
+      {
+        "id": "heb-1-3",
+        "book": "Hebrews",
+        "chapter": 1,
+        "verse_start": 3,
+        "verse_end": 3,
+        "text": "Who being the brightness of his glory, and the express image of his person, and upholding all things by the word of his power, when he had by himself purged our sins, sat down on the right hand of the Majesty on high.",
+        "source": "public-domain-kjv",
+        "attribution": "King James Version (public domain)"
+      },
+      {
+        "id": "rev-1-8",
+        "book": "Revelation",
+        "chapter": 1,
+        "verse_start": 8,
+        "verse_end": 8,
+        "text": "I am Alpha and Omega, the beginning and the ending, saith the Lord, which is, and which was, and which is to come, the Almighty.",
+        "source": "public-domain-kjv",
+        "attribution": "King James Version (public domain)"
+      },
+      {
+        "id": "john-8-58",
+        "book": "John",
+        "chapter": 8,
+        "verse_start": 58,
+        "verse_end": 58,
+        "text": "Jesus said unto them, Verily, verily, I say unto you, Before Abraham was, I am.",
+        "source": "public-domain-kjv",
+        "attribution": "King James Version (public domain)"
+      }
+    ],
+    "historical": "The Arian controversy (early 4th century) centered on whether the Son was created or eternally begotten. Arius taught 'there was a time when the Son was not.' The Council of Nicaea (325) rejected this, affirming homoousios ('of one substance'). The Cappadocians clarified that the Son is eternally generated from the Father's essence. The Council of Chalcedon (451) defined the two natures. The Reformation reaffirmed these definitions against Socinianism and other anti-Trinitarian movements.",
+    "footnotes": ["nicene-creed-381", "chalcedon-451", "athanasian-creed"]
+  },
+  "lds": {
+    "position": "Jesus Christ is the literal firstborn spirit son of the Father and the Only Begotten Son in the flesh. He is the Creator of the world under the direction of the Father. He progressed to become like the Father through obedience and exaltation. In the premortal council, he was chosen as the Redeemer. His atonement makes resurrection and the possibility of exaltation available to all who exercise faith, repent, are baptized, and endure to the end.",
+    "canonical_refs": [
+      {
+        "id": "dc-93-21",
+        "work": "Doctrine and Covenants",
+        "reference": "D&C 93:21",
+        "text": "And now, verily I say unto you, I was in the beginning with the Father, and am the Firstborn;",
+        "source_url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/93?lang=eng&id=21#p21",
+        "edition": "2013"
+      },
+      {
+        "id": "mosiah-3-8",
+        "work": "Book of Mormon",
+        "reference": "Mosiah 3:8",
+        "text": "And he shall be called Jesus Christ, the Son of God, the Father of heaven and earth, the Creator of all things from the beginning; and his mother shall be called Mary.",
+        "source_url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/3?lang=eng&id=8#p8",
+        "edition": "2013"
+      },
+      {
+        "id": "abraham-3-24",
+        "work": "Pearl of Great Price",
+        "reference": "Abraham 3:24",
+        "text": "And there stood one among them that was like unto God, and he said unto those who were with him: We will go down, for there is space there, and we will take of these materials, and we will make an earth whereon these may dwell;",
+        "source_url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/3?lang=eng&id=24#p24",
+        "edition": "2013"
+      }
+    ],
+    "official_sources": ["lds-jesus-christ-2013", "lds-kg-2007", "lds-topical-guide-jesus-christ"],
+    "footnotes": ["lds-kg-2007", "lds-dc-130-22"]
+  },
+  "highlights": [
+    {
+      "type": "contradict",
+      "color": "red",
+      "label": "Direct contradiction on eternal deity vs. progression",
+      "explanation": "John 1:1-3 and Colossians 1:15-17 affirm that Christ is the eternal Creator through whom all things were made. LDS teaching that Christ is the 'Firstborn' spirit son who progressed to godhood contradicts the biblical affirmation that he 'was God' in the beginning and that 'without him was not any thing made.' If Christ progressed from a lesser state, he cannot be the uncreated Creator of all things.",
+      "refs": ["john-1-1-3", "col-1-15-17", "dc-93-21"]
+    },
+    {
+      "type": "diff",
+      "color": "orange",
+      "label": "Significant difference on 'Firstborn'",
+      "explanation": "Colossians 1:15 calls Christ 'the firstborn of every creature.' Historic Christian interpretation understands this as a title of preeminence and heirship (cf. Psalm 89:27), not a statement of created origin. LDS interpretation takes 'Firstborn' literally as the first spirit child of the Father. The surrounding context (Colossians 1:16-17) states that 'by him were all things created' and 'he is before all things,' which is incompatible with a created origin.",
+      "refs": ["col-1-15-17"]
+    },
+    {
+      "type": "additional",
+      "color": "blue",
+      "label": "Additional revelation on premortal existence",
+      "explanation": "The doctrine that Jesus was the 'Firstborn' in a premortal council of spirit children, and that he was chosen as the Redeemer in opposition to Lucifer, is not found in the biblical canon. These teachings appear in Abraham 3, Moses 4, and later LDS commentary.",
+      "refs": ["abraham-3-24"]
+    }
+  ],
+  "disagreements": [
+    "Whether Christ is eternally God or progressed from a lesser state",
+    "Whether 'Firstborn' refers to created origin or preeminence",
+    "Whether Christ created the world ex nihilo or organized pre-existing matter",
+    "Whether Christ's deity is intrinsic or acquired through exaltation"
+  ],
+  "strongest_christian": "The prologue of John (1:1-18) and the Christ-hymn of Colossians (1:15-20) are the clearest New Testament affirmations of Christ's eternal deity and role as Creator. The application of Isaiah 44:6 ('I am the first, and I am the last') to Christ in Revelation 1:8, 17; 2:8; 22:13 is only coherent if Christ shares the divine identity. The early Church's rejection of Arianism was not an innovation but a defense of the apostolic witness against the claim that there was a time when the Son 'was not.'",
+  "strongest_lds": "The Book of Mormon and Doctrine and Covenants contain explicit statements that Christ is the Creator (Mosiah 3:8; 2 Nephi 9:6) and that he was 'in the beginning with the Father' (D&C 93:21). These are presented as additional revelation clarifying the biblical record. The premortal council narrative (Abraham 3; Moses 4) provides context for Christ's role as Redeemer that is absent from the biblical text.",
+  "unanswered": "If Christ is the 'Firstborn' spirit son, how does this relate to the biblical statement that 'in him all the fulness of the Godhead dwells bodily' (Colossians 2:9)? If Christ progressed to become like the Father, what was his status before that progression, and how does this avoid subordinating the Son ontologically?"
+}
