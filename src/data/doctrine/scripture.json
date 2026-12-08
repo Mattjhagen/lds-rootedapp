@@ -44,7 +44,7 @@
       }
     ],
     "historical": "The Muratorian Fragment (c. 170-200) lists most of the New Testament books. The Council of Laodicea (c. 360) and the Council of Rome (382) defined the canon. The Reformation rejected the deuterocanonical books as non-canonical. The Westminster Confession (1646) articulated the Protestant doctrine of sola scriptura. The closing of the canon is tied to the closing of the apostolic age.",
-    "footnotes": ["nicene-creed-381", "athanasian-creed"]
+    "footnotes": ["westminster-canon", "matt-16-18-20"]
   },
   "lds": {
     "position": "The Bible is the word of God 'as far as it is translated correctly' (Articles of Faith 1:8). The Book of Mormon is 'another testament of Jesus Christ' translated by Joseph Smith from golden plates. The Doctrine and Covenants contains revelations given to Joseph Smith and later prophets. The Pearl of Great Price contains the Book of Moses, the Book of Abraham, and Joseph Smith—History. These four standard works are equally authoritative. Additional revelation continues through living prophets.",
@@ -75,7 +75,7 @@
       }
     ],
     "official_sources": ["lds-aof-8", "lds-bom-intro-2013", "lds-dc-68-4"],
-    "footnotes": ["js-history-1-17", "lds-kg-2007"]
+    "footnotes": ["aof-1-8", "lds-kg-2007"]
   },
   "highlights": [
     {

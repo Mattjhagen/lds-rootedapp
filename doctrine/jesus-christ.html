@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jesus Christ: Eternal Deity and Relation to the Father | LDS Rooted</title>
+  <meta name="description" content="Historic Christianity confesses Jesus Christ as the eternal, uncreated Son of God. LDS teaching holds that Jesus is the literal firstborn spirit son who progressed to become like the Father.">
+  <link rel="canonical" href="https://lds.rootedapp.space/doctrine/jesus-christ.html">
+  <link rel="stylesheet" href="../assets/css/heirloom.css">
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a href="/" class="logo">LDS Rooted</a>
+      <nav>
+        <a href="/">Home</a>
+        <a href="/doctrine/">Doctrine</a>
+      </nav>
+    </header>
+
+    <nav class="breadcrumb"><a href="/">Home</a><span>›</span><a href="/doctrine/">Doctrine</a><span>›</span><strong>Jesus Christ</strong></nav>
+
+    <h1>Jesus Christ</h1>
+    <span style="font-family:var(--sans);font-size:0.9rem;color:var(--secondary);">Eternal Deity and Relation to the Father • Status: Complete</span>
+
+    <h2>Overview</h2>
+    <p>Historic Christianity confesses Jesus Christ as the eternal, uncreated Son of God, of one substance with the Father, who became incarnate for our salvation. LDS teaching holds that Jesus is the literal firstborn <span class="diff-word">spirit<span class="asterisk" onclick="showDiff('spirit-son')">*</span></span> son of the Father, the Only Begotten in the flesh, and that he progressed to become <span class="diff-word">like<span class="asterisk" onclick="showDiff('like-the-father')">*</span></span> the Father through obedience and exaltation.</p>
+
+    <h2>Historic Christian Position</h2>
+    <p>Jesus Christ is the eternal Word (Logos) who was with God and was God from the beginning (John 1:1-3). He is begotten of the Father before all ages, not created. In the incarnation, the Son assumed a human nature without ceasing to be God.</p>
+
+    <div class="verse highlight-red"><span class="verse-num">John 1:1</span><span class="verse-text">In the beginning was the Word, and the Word was with God, and the Word was <span class="diff-word">God<span class="asterisk" onclick="showDiff('eternal')">*</span></span>.<span class="fn-marker" onclick="showCitation('nicene-creed-381')">†</span></span></div>
+    <div class="verse highlight-red"><span class="verse-num">Col 1:15</span><span class="verse-text">Who is the image of the invisible God, the <span class="diff-word">firstborn of every creature<span class="asterisk" onclick="showDiff('firstborn')">*</span></span>: For by him were all things created.<span class="fn-marker" onclick="showCitation('athanasian-creed')">†</span></span></div>
+
+    <h2>Official LDS Position</h2>
+    <p>Jesus Christ is the literal firstborn spirit son of the Father and the Only Begotten Son in the flesh. He is the Creator of the world under the direction of the Father. He progressed to become like the Father through obedience and exaltation.</p>
+
+    <div class="verse highlight-red"><span class="verse-num">D&amp;C 93:21</span><span class="verse-text">And now, verily I say unto you, I was in the beginning with the Father, and am the <span class="diff-word">Firstborn<span class="asterisk" onclick="showDiff('firstborn')">*</span></span>.<span class="fn-marker" onclick="showCitation('js-history-1-17')">†</span></span></div>
+
+    <h2>Key Disagreements</h2>
+    <ul style="margin-left:1.25rem;line-height:1.85;">
+      <li>Whether Christ is eternally God or progressed from a lesser state</li>
+      <li>Whether "Firstborn" refers to created origin or preeminence</li>
+      <li>Whether Christ's deity is intrinsic or acquired through exaltation</li>
+    </ul>
+
+    <h2>Strongest Arguments</h2>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;margin-top:1rem;">
+      <div style="background:#f0f4f8;padding:1.1rem;border-radius:10px;font-size:0.95rem;">
+        <strong style="color:#3d6b4f;">Historic Christian</strong><br>
+        The prologue of John (1:1-18) and the Christ-hymn of Colossians (1:15-20) are the clearest New Testament affirmations of Christ's eternal deity and role as Creator. The application of Isaiah 44:6 to Christ in Revelation is only coherent if Christ shares the divine identity.
+      </div>
+      <div style="background:#fefce8;padding:1.1rem;border-radius:10px;font-size:0.95rem;">
+        <strong style="color:#854d0e;">LDS</strong><br>
+        The Book of Mormon and Doctrine and Covenants contain explicit statements that Christ is the Creator (Mosiah 3:8) and that he was "in the beginning with the Father" (D&amp;C 93:21). These are presented as additional revelation.
+      </div>
+    </div>
+
+    <footer>
+      <p><a href="/doctrine/">Back to Doctrine Explorer</a></p>
+    </footer>
+  </div>
+
+  <div id="sheet-overlay" class="sheet-overlay" onclick="closeSheet()"></div>
+  <div id="footnote-sheet" class="footnote-sheet">
+    <div class="sheet-handle"></div>
+    <div class="sheet-header">
+      <span id="sheet-title" class="sheet-title"></span>
+      <button class="sheet-close" onclick="closeSheet()">×</button>
+    </div>
+    <div id="sheet-body" class="sheet-body"></div>
+  </div>
+
+  <script>
+    const CITATIONS = {
+      'nicene-creed-381': { source: 'Council of Constantinople (Nicene-Constantinopolitan Creed)', date: '381 AD', url: 'https://www.ccel.org/ccel/schaff/creeds2.iv.i.iii.html', quote: 'We believe in one God, the Father Almighty... And in one Lord Jesus Christ, the only-begotten Son of God, begotten of the Father before all worlds; God of God, Light of Light, very God of very God; begotten, not made, being of one substance with the Father...' },
+      'athanasian-creed': { source: 'Athanasian Creed', date: 'late 5th–early 6th century', url: 'https://www.ccel.org/ccel/schaff/creeds2.iv.i.iv.html', quote: 'We worship one God in Trinity, and Trinity in Unity; Neither confounding the persons nor dividing the substance...' },
+      'js-history-1-17': { source: 'Joseph Smith—History 1:17', date: '1838 / 2013', url: 'https://www.churchofjesuschrist.org/study/scriptures/pgp/js-h/1?id=17', quote: 'When the light rested upon me I saw two Personages, whose brightness and glory defy all description, standing above me in the air. One of them spake unto me, calling me by name and said, pointing to the other—This is My Beloved Son. Hear Him!' }
+    };
+    function showCitation(id){ const c=CITATIONS[id]; if(!c)return; const o=document.getElementById('sheet-overlay'),s=document.getElementById('footnote-sheet'),b=document.getElementById('sheet-body'),t=document.getElementById('sheet-title'); t.textContent=c.source; b.innerHTML=`<div class="citation"><h4>Primary Source</h4><p>${c.quote}</p><div class="citation-meta">${c.date} • <a href="${c.url}" target="_blank">View source →</a></div></div>`; o.classList.add('open'); s.classList.add('open'); }
+
+    function showDiff(key) {
+      const overlay = document.getElementById('sheet-overlay');
+      const sheet = document.getElementById('footnote-sheet');
+      const body = document.getElementById('sheet-body');
+      const title = document.getElementById('sheet-title');
+      title.textContent = 'Doctrinal Difference';
+
+      const diffs = {
+        'eternal': {
+          christian: 'Christ is eternally God, uncreated, of one substance with the Father from all eternity. There was never a time when the Son "was not."',
+          lds: 'Christ is the literal firstborn spirit son of the Father. He progressed to become like the Father through obedience and exaltation.',
+          sources: 'Nicene Creed (381) vs. D&C 93:21; Abraham 3:24'
+        },
+        'firstborn': {
+          christian: '"Firstborn of every creature" is a title of preeminence and heirship (cf. Psalm 89:27), not a statement of created origin. The surrounding context states that "by him were all things created" and "he is before all things."',
+          lds: 'Christ is literally the first spirit child of the Father, the "Firstborn" in the premortal council. This is presented as additional revelation clarifying the biblical text.',
+          sources: 'Colossians 1:15-17 vs. D&C 93:21; Abraham 3'
+        },
+        'spirit-son': {
+          christian: 'Christ is the eternal Son, begotten of the Father from all eternity, not created. The term "spirit son" is not used in historic Christian theology to describe the eternal generation of the Son.',
+          lds: 'Jesus is the literal firstborn spirit son of Heavenly Father in the premortal existence. He is the first spirit child and the Only Begotten in the flesh.',
+          sources: 'D&C 93:21; Abraham 3:24; official LDS teaching on premortal existence'
+        },
+        'like-the-father': {
+          christian: 'Christ is eternally God, not one who progressed to become like the Father. The idea of progression from a lesser state to deity is rejected as Arianism.',
+          lds: 'Christ progressed to become like the Father through obedience and exaltation. As man is, God once was; as God is, man may become.',
+          sources: 'Lorenzo Snow couplet; official LDS teaching on exaltation'
+        }
+      };
+
+      const d = diffs[key] || { christian: 'See sources.', lds: 'See sources.', sources: '' };
+      body.innerHTML = `
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem;">
+          <div style="background:#f0f4f8;padding:1rem;border-radius:8px;">
+            <strong style="color:#3d6b4f;font-family:var(--sans);font-size:0.8rem;">CHRISTIAN READING</strong><br>
+            <span style="font-size:0.95rem;">${d.christian}</span>
+          </div>
+          <div style="background:#fefce8;padding:1rem;border-radius:8px;">
+            <strong style="color:#854d0e;font-family:var(--sans);font-size:0.8rem;">LDS READING</strong><br>
+            <span style="font-size:0.95rem;">${d.lds}</span>
+          </div>
+        </div>
+        <div class="citation-meta" style="font-size:0.8rem;">${d.sources}</div>
+      `;
+      overlay.classList.add('open');
+      sheet.classList.add('open');
+    }
+
+    function closeSheet(){ document.getElementById('sheet-overlay').classList.remove('open'); document.getElementById('footnote-sheet').classList.remove('open'); }
+    document.addEventListener('keydown',e=>{if(e.key==='Escape')closeSheet();});
+  </script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+{
+  "book": "Genesis",
+  "chapter": 1,
+  "differences": [
+    {
+      "verse": 1,
+      "highlight_words": ["created"],
+      "type": "interpret",
+      "color": "orange",
+      "explanation": {
+        "christian": "God brought the universe into existence out of nothing (ex nihilo). This has been the dominant Christian view since the early church.",
+        "lds": "God organized pre-existing eternal matter. Abraham 3–4 describes the Gods taking 'materials' and forming the earth.",
+        "sources": "Abraham 3:24; 4:1; D&C 93:33"
+      }
+    },
+    {
+      "verse": 2,
+      "highlight_words": ["God’s Spirit"],
+      "type": "interpret",
+      "color": "yellow",
+      "explanation": {
+        "christian": "The Holy Spirit, the third Person of the Trinity, active in creation.",
+        "lds": "Often understood in connection with the Light of Christ and the premortal existence of spirits.",
+        "sources": "D&C 88:6-13; Abraham 3"
+      }
+    },
+    {
+      "verse": 5,
+      "highlight_words": ["first day"],
+      "type": "interpret",
+      "color": "yellow",
+      "explanation": {
+        "christian": "Traditionally understood as a literal 24-hour day, though many allow for longer periods.",
+        "lds": "Abraham 3:4 teaches that time on Kolob differs from earth time. Some LDS leaders have taught that the 'days' were creative periods of unknown length.",
+        "sources": "Abraham 3:4"
+      }
+    }
+  ],
+  "commentary": "Genesis 1 is foundational. While the text is largely the same, the interpretive framework differs significantly. LDS theology reads this chapter through the lens of the Book of Abraham (pre-earth life, organization of matter) and modern revelation about the nature of God and creation."
+}

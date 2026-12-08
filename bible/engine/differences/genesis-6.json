@@ -1,0 +1,18 @@
+{
+  "book": "Genesis",
+  "chapter": 6,
+  "differences": [
+    {
+      "verse": 2,
+      "highlight_words": ["sons of God"],
+      "type": "interpret",
+      "color": "yellow",
+      "explanation": {
+        "christian": "Often understood as the godly line of Seth intermarrying with the ungodly line of Cain.",
+        "lds": "Frequently interpreted as premortal spirits (sons of God) taking mortal wives, leading to the corruption that brought the Flood.",
+        "sources": "Moses 8:13-15; official LDS commentary"
+      }
+    }
+  ],
+  "commentary": "Genesis 6 introduces the events leading to the Flood. LDS interpretation often connects the 'sons of God' with premortal spirits, providing additional context not present in the biblical text alone."
+}

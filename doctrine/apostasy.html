@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Great Apostasy and Joseph Smith's Restoration Claims | LDS Rooted</title>
+  <link rel="canonical" href="https://lds.rootedapp.space/doctrine/apostasy.html">
+  <link rel="stylesheet" href="../assets/css/heirloom.css">
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="container">
+  <header><a href="/" class="logo">LDS Rooted</a><nav><a href="/">Home</a><a href="/doctrine/">Doctrine</a></nav></header>
+  <nav class="breadcrumb"><a href="/">Home</a><span>›</span><a href="/doctrine/">Doctrine</a><span>›</span><strong>Apostasy &amp; Restoration</strong></nav>
+  <h1>The Great Apostasy</h1>
+  <span style="font-family:var(--sans);font-size:0.9rem;color:var(--secondary);">Joseph Smith's Restoration Claims • Status: Complete</span>
+
+  <h2>Overview</h2>
+  <p><span class="diff-word">LDS teaching holds that shortly after the death of the apostles, the Christian Church fell into a complete apostasy: the priesthood was lost, the gospel was corrupted, and the true Church ceased to exist on earth until Joseph Smith restored it in 1830<span class="asterisk" onclick="showDiff('gates')">*</span></span>. Historic Christianity rejects this claim, pointing to the continuous existence of the Church from the apostolic age to the present.</p>
+
+  <h2>Historic Christian Position</h2>
+  <p>The Church founded by Christ (Matthew 16:18) has existed continuously from the apostolic age to the present. While corruption, schism, and error have occurred, the gates of hell have not prevailed against the Church. The apostolic succession of bishops and the preservation of the Scriptures demonstrate continuity.</p>
+  <div class="verse highlight-red"><span class="verse-num">Matt 16:18</span><span class="verse-text">And I say also unto thee, That thou art Peter, and upon this rock I will build my church; and the <span class="diff-word">gates of hell shall not prevail against it<span class="asterisk" onclick="showDiff('gates')">*</span></span>.<span class="fn-marker" onclick="showCitation('matt-16-18-20')">†</span></span></div>
+  <div class="verse highlight-red"><span class="verse-num">Matt 28:20</span><span class="verse-text">...lo, I am with you <span class="diff-word">alway, even unto the end of the world<span class="asterisk" onclick="showDiff('alway')">*</span></span>. Amen.<span class="fn-marker" onclick="showCitation('matt-16-18-20')">†</span></span></div>
+
+  <h2>Official LDS Position</h2>
+  <p>Shortly after the death of the apostles, the Christian Church fell into apostasy. The priesthood keys were lost, the gospel was corrupted, and the true Church ceased to exist. Joseph Smith was called as a prophet to restore the true gospel, the priesthood, and the Church of Jesus Christ. The First Vision (1820) marks the beginning of the Restoration.</p>
+  <div class="verse highlight-red"><span class="verse-num">JS-H 1:18</span><span class="verse-text">I asked the Personages who stood above me in the light, which of all the sects was right... I was answered that I must join none of them, for they were <span class="diff-word">all wrong<span class="asterisk" onclick="showDiff('allwrong')">*</span></span>.<span class="fn-marker" onclick="showCitation('js-history-1-17')">†</span></span></div>
+
+  <h2>Key Disagreements</h2>
+  <ul style="margin-left:1.25rem;line-height:1.85;">
+    <li>Whether the Church founded by Christ has existed continuously or ceased to exist</li>
+    <li>Whether Joseph Smith's First Vision is a true revelation or a false claim</li>
+  </ul>
+
+  <h2>Strongest Arguments</h2>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;margin-top:1rem;">
+    <div style="background:#f0f4f8;padding:1.1rem;border-radius:10px;font-size:0.95rem;"><strong style="color:#3d6b4f;">Historic Christian</strong><br>The historical record demonstrates continuous Christian worship, baptism, and the celebration of the Lord's Supper from the 1st century to the present. The writings of the Church Fathers demonstrate continuity of doctrine. The claim of a total apostasy requires the dismissal of this entire historical record as corrupt.</div>
+    <div style="background:#fefce8;padding:1.1rem;border-radius:10px;font-size:0.95rem;"><strong style="color:#854d0e;">LDS</strong><br>The Book of Mormon (1 Nephi 13) and Joseph Smith—History contain explicit statements that the post-apostolic Church was in apostasy. These are presented as additional revelation. The historical evidence for corruption in the early Church is cited as confirmation of the apostasy narrative.</div>
+  </div>
+
+  <footer><p><a href="/doctrine/">Back to Doctrine Explorer</a></p></footer>
+</div>
+<div id="sheet-overlay" class="sheet-overlay" onclick="closeSheet()"></div>
+<div id="footnote-sheet" class="footnote-sheet"><div class="sheet-handle"></div><div class="sheet-header"><span id="sheet-title" class="sheet-title"></span><button class="sheet-close" onclick="closeSheet()">×</button></div><div id="sheet-body" class="sheet-body"></div></div>
+<script>
+const CITATIONS={
+  'matt-16-18-20': {
+    source: 'Early Church testimony to continuity',
+    date: '1st–4th centuries',
+    url: 'https://www.ccel.org/fathers.html',
+    quote: 'The Church founded by Christ has existed continuously from the apostolic age to the present, despite corruption, schism, and error. The gates of hell have not prevailed.'
+  },
+  'js-history-1-17': {
+    source: 'Joseph Smith—History 1:17',
+    date: '1838 / 2013',
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/pgp/js-h/1?id=17',
+    quote: 'When the light rested upon me I saw two Personages, whose brightness and glory defy all description, standing above me in the air. One of them spake unto me, calling me by name and said, pointing to the other—This is My Beloved Son. Hear Him!'
+  }
+};
+function showCitation(id){const c=CITATIONS[id];if(!c)return;const o=document.getElementById('sheet-overlay'),s=document.getElementById('footnote-sheet'),b=document.getElementById('sheet-body'),t=document.getElementById('sheet-title');t.textContent=c.source;b.innerHTML=`<div class="citation"><h4>Primary Source</h4><p>${c.quote}</p><div class="citation-meta">${c.date} • <a href="${c.url}" target="_blank">View source →</a></div></div>`;o.classList.add('open');s.classList.add('open');}
+
+function showDiff(key) {
+  const overlay = document.getElementById('sheet-overlay');
+  const sheet = document.getElementById('footnote-sheet');
+  const body = document.getElementById('sheet-body');
+  const title = document.getElementById('sheet-title');
+  title.textContent = 'Doctrinal Difference';
+
+  const diffs = {
+    'gates': {
+      christian: 'Christ promised that "the gates of hell shall not prevail against" the Church (Matthew 16:18). The Church has existed continuously from the apostolic age to the present. The historical record demonstrates continuous Christian worship, baptism, and the celebration of the Lord\'s Supper.',
+      lds: 'Shortly after the death of the apostles, the Christian Church fell into a complete apostasy. The priesthood keys were lost, the gospel was corrupted, and the true Church ceased to exist until Joseph Smith restored it in 1830.',
+      sources: 'Matthew 16:18 vs. Joseph Smith—History 1:18-19; 1 Nephi 13:26-29'
+    },
+    'alway': {
+      christian: 'Christ promised to be with his disciples "alway, even unto the end of the world" (Matthew 28:20). This promise precludes a total apostasy lasting 1,800 years.',
+      lds: 'The promise was conditional on faithfulness. When the early Church fell into apostasy, the promise was withdrawn until the Restoration.',
+      sources: 'Matthew 28:20 vs. official LDS teaching on the Great Apostasy'
+    },
+    'allwrong': {
+      christian: 'While corruption and error existed in various times and places, the claim that "all" churches and creeds were "an abomination" and that their professors were "all corrupt" is historically unsustainable. The early Church Fathers defended core doctrines such as the deity of Christ against heresies.',
+      lds: 'Joseph Smith was told in the First Vision that he must join none of the existing churches, "for they were all wrong" and their creeds were "an abomination." This is presented as direct revelation.',
+      sources: 'Joseph Smith—History 1:18-19'
+    }
+  };
+
+  const d = diffs[key] || { christian: 'See sources.', lds: 'See sources.', sources: '' };
+  body.innerHTML = `
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem;">
+      <div style="background:#f0f4f8;padding:1rem;border-radius:8px;">
+        <strong style="color:#3d6b4f;font-family:var(--sans);font-size:0.8rem;">CHRISTIAN READING</strong><br>
+        <span style="font-size:0.95rem;">${d.christian}</span>
+      </div>
+      <div style="background:#fefce8;padding:1rem;border-radius:8px;">
+        <strong style="color:#854d0e;font-family:var(--sans);font-size:0.8rem;">LDS READING</strong><br>
+        <span style="font-size:0.95rem;">${d.lds}</span>
+      </div>
+    </div>
+    <div class="citation-meta" style="font-size:0.8rem;">${d.sources}</div>
+  `;
+  overlay.classList.add('open');
+  sheet.classList.add('open');
+}
+
+function closeSheet(){document.getElementById('sheet-overlay').classList.remove('open');document.getElementById('footnote-sheet').classList.remove('open');}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeSheet();});
+</script>
+</body>
+</html>

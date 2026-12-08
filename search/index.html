@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Search &amp; Cross-Reference | LDS Rooted</title>
+  <link rel="stylesheet" href="../assets/css/heirloom.css">
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <style>
+    .search-input {
+      width: 100%;
+      padding: 0.85rem 1rem;
+      font-size: 1.1rem;
+      border: 2px solid var(--border);
+      border-radius: 10px;
+      margin-bottom: 1.5rem;
+    }
+    .result {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem 1.25rem;
+      margin-bottom: 0.75rem;
+    }
+    .result .ref {
+      font-family: var(--sans);
+      font-weight: 700;
+      color: var(--accent);
+      font-size: 0.9rem;
+    }
+    .result .text {
+      margin-top: 0.35rem;
+      font-size: 1rem;
+    }
+    .result .volume {
+      font-size: 0.8rem;
+      color: var(--secondary);
+      margin-top: 0.25rem;
+    }
+    .filter {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      margin-bottom: 1rem;
+    }
+    .filter-btn {
+      padding: 0.35rem 0.85rem;
+      border: 1px solid var(--border);
+      background: #fff;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      cursor: pointer;
+    }
+    .filter-btn.active {
+      background: var(--accent);
+      color: white;
+      border-color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a href="/" class="logo">LDS Rooted</a>
+      <nav>
+        <a href="/">Home</a>
+        <a href="/doctrine/">Doctrine</a>
+        <a href="/bible/">Bible</a>
+      </nav>
+    </header>
+
+    <h1>Search &amp; Cross-Reference</h1>
+    <p style="color:var(--secondary);max-width:620px;">Search across the Bible, Book of Mormon, Doctrine and Covenants, and Pearl of Great Price. Results link to comparison pages where available.</p>
+
+    <input type="text" id="search-input" class="search-input" placeholder="Search scripture text or reference (e.g., 'created', 'Mosiah 18', 'D&amp;C 121')">
+
+    <div class="filter">
+      <button class="filter-btn active" data-volume="all">All</button>
+      <button class="filter-btn" data-volume="Old Testament">Old Testament</button>
+      <button class="filter-btn" data-volume="New Testament">New Testament</button>
+      <button class="filter-btn" data-volume="Book of Mormon">Book of Mormon</button>
+      <button class="filter-btn" data-volume="Doctrine and Covenants">D&amp;C</button>
+      <button class="filter-btn" data-volume="Pearl of Great Price">PoGP</button>
+    </div>
+
+    <div id="results"></div>
+  </div>
+
+  <script>
+    let allRecords = [];
+    let currentFilter = 'all';
+
+    // Load the CSV data
+    async function loadData() {
+      const response = await fetch('../data/lds-scriptures/csv/lds-scriptures.csv');
+      const text = await response.text();
+      const lines = text.trim().split('\n');
+      const headers = lines[0].split(',');
+
+      allRecords = lines.slice(1).map(line => {
+        // Simple CSV split (handles most cases in this dataset)
+        const values = line.split(/,(?=(?:(?:[^"]*"){2})*[^"]*$)/);
+        const obj = {};
+        headers.forEach((h, i) => {
+          obj[h.trim()] = (values[i] || '').replace(/^"|"$/g, '').trim();
+        });
+        return obj;
+      });
+
+      console.log(`Loaded ${allRecords.length} verses`);
+    }
+
+    function filterAndSearch(query) {
+      if (!query) return [];
+
+      const q = query.toLowerCase();
+      let results = allRecords;
+
+      if (currentFilter !== 'all') {
+        results = results.filter(r => r.volume_title === currentFilter);
+      }
+
+      return results.filter(r => 
+        r.scripture_text.toLowerCase().includes(q) ||
+        `${r.book_short_title} ${r.chapter_number}:${r.verse_number}`.toLowerCase().includes(q) ||
+        r.book_title.toLowerCase().includes(q)
+      ).slice(0, 50); // Limit results
+    }
+
+    function renderResults(results) {
+      const container = document.getElementById('results');
+      if (results.length === 0) {
+        container.innerHTML = '<p style="color:var(--secondary);">No results found.</p>';
+        return;
+      }
+
+      let html = '';
+      results.forEach(r => {
+        const ref = `${r.book_short_title} ${r.chapter_number}:${r.verse_number}`;
+        const hasComparison = r.volume_title === 'Old Testament' || r.volume_title === 'New Testament';
+        const link = hasComparison 
+          ? `<a href="../bible/${r.book_title.toLowerCase()}/${r.chapter_number}/" style="color:var(--accent);font-size:0.85rem;">View comparison →</a>`
+          : '';
+
+        html += `
+          <div class="result">
+            <div class="ref">${ref}</div>
+            <div class="text">${r.scripture_text}</div>
+            <div class="volume">${r.volume_title} • ${r.book_title}</div>
+            ${link}
+          </div>
+        `;
+      });
+
+      container.innerHTML = html;
+    }
+
+    function setupFilters() {
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          currentFilter = btn.dataset.volume;
+
+          const query = document.getElementById('search-input').value.trim();
+          if (query) {
+            const results = filterAndSearch(query);
+            renderResults(results);
+          }
+        });
+      });
+    }
+
+    function setupSearch() {
+      const input = document.getElementById('search-input');
+      input.addEventListener('input', () => {
+        const query = input.value.trim();
+        if (query.length < 2) {
+          document.getElementById('results').innerHTML = '';
+          return;
+        }
+        const results = filterAndSearch(query);
+        renderResults(results);
+      });
+    }
+
+    async function init() {
+      await loadData();
+      setupFilters();
+      setupSearch();
+      console.log('Search initialized');
+    }
+
+    init();
+  </script>
+</body>
+</html>

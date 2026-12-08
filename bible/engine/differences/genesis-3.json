@@ -1,0 +1,18 @@
+{
+  "book": "Genesis",
+  "chapter": 3,
+  "differences": [
+    {
+      "verse": 5,
+      "highlight_words": ["gods, knowing good and evil"],
+      "type": "interpret",
+      "color": "orange",
+      "explanation": {
+        "christian": "The serpent's promise is a lie that leads to the Fall. Humanity sought to be 'like God' in a rebellious way, resulting in sin and death.",
+        "lds": "The Fall was necessary and planned. 2 Nephi 2 teaches that without the Fall there would be no mortality, no children, and no opportunity for joy. The 'knowledge of good and evil' is part of becoming like God.",
+        "sources": "2 Nephi 2:22–25; Moses 5:11"
+      }
+    }
+  ],
+  "commentary": "Genesis 3 (The Fall) is one of the most significant points of divergence. LDS theology views the Fall as a necessary step forward that introduced agency, mortality, and the opportunity for redemption and joy."
+}

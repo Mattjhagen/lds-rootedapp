@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{BOOK}} {{CHAPTER}} | LDS Rooted</title>
+  <meta name="description" content="Side-by-side comparison of {{BOOK}} {{CHAPTER}} with LDS doctrinal differences highlighted and annotated.">
+  <link rel="stylesheet" href="../../../assets/css/heirloom.css">
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <style>
+    .compare-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 2rem; }
+    @media (max-width: 900px) { .compare-grid { grid-template-columns: 1fr; } }
+    .pane { background: #fff; border: 1px solid var(--border); border-radius: 12px; padding: 1.5rem; }
+    .pane h3 { font-family: var(--sans); font-size: 0.95rem; color: var(--secondary); margin-bottom: 1rem; padding-bottom: 0.5rem; border-bottom: 1px solid var(--border); }
+    .verse-row { display: flex; gap: 1rem; margin-bottom: 0.75rem; padding-bottom: 0.55rem; border-bottom: 1px solid #f0e6d8; }
+    .verse-row:last-child { border-bottom: none; }
+    .verse-num { font-family: var(--sans); font-size: 0.72rem; font-weight: 700; color: var(--accent); min-width: 2rem; padding-top: 0.1rem; }
+    .commentary { background: #f8f1e3; border-left: 4px solid var(--gold); padding: 1rem 1.25rem; margin: 2rem 0; font-size: 0.95rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a href="/" class="logo">LDS Rooted</a>
+      <nav>
+        <a href="/">Home</a>
+        <a href="/doctrine/">Doctrine</a>
+        <a href="/bible/">Bible</a>
+      </nav>
+    </header>
+
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">Home</a><span>›</span>
+      <a href="/bible/">Bible</a><span>›</span>
+      <a href="/bible/{{BOOK_SLUG}}/">{{BOOK}}</a><span>›</span>
+      <strong>Chapter {{CHAPTER}}</strong>
+    </nav>
+
+    <h1>{{BOOK}} {{CHAPTER}}</h1>
+    <span style="font-family:var(--sans);font-size:0.9rem;color:var(--secondary);">{{BOOK_LONG}} • Side-by-Side Comparison</span>
+
+    <div class="commentary">
+      <strong>System Commentary — {{BOOK}} {{CHAPTER}}</strong><br>
+      {{COMMENTARY}}
+    </div>
+
+    <div class="compare-grid">
+      <!-- Standard KJV -->
+      <div class="pane">
+        <h3>King James Version (Public Domain)</h3>
+        {{STANDARD_VERSES}}
+      </div>
+
+      <!-- LDS View -->
+      <div class="pane">
+        <h3>LDS Edition View — Key Differences Highlighted</h3>
+        {{LDS_VERSES}}
+      </div>
+    </div>
+
+    <footer>
+      <p>Text from public-domain sources. Official verification: <a href="https://www.churchofjesuschrist.org/study/scriptures" target="_blank">churchofjesuschrist.org</a></p>
+      <p><a href="/bible/">← Back to Bible Index</a></p>
+    </footer>
+  </div>
+
+  <div id="sheet-overlay" class="sheet-overlay" onclick="closeSheet()"></div>
+  <div id="footnote-sheet" class="footnote-sheet">
+    <div class="sheet-handle"></div>
+    <div class="sheet-header">
+      <span id="sheet-title" class="sheet-title"></span>
+      <button class="sheet-close" onclick="closeSheet()">×</button>
+    </div>
+    <div id="sheet-body" class="sheet-body"></div>
+  </div>
+
+  <script>
+    function showDiff(key) {
+      const overlay = document.getElementById('sheet-overlay');
+      const sheet = document.getElementById('footnote-sheet');
+      const body = document.getElementById('sheet-body');
+      const title = document.getElementById('sheet-title');
+      title.textContent = 'Doctrinal Difference';
+
+      const diffs = {{DIFFS_JSON}};
+
+      const d = diffs[key] || { christian: 'See sources.', lds: 'See sources.', sources: '' };
+      body.innerHTML = `
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem;">
+          <div style="background:#f0f4f8;padding:1rem;border-radius:8px;">
+            <strong style="color:#3d6b4f;font-family:var(--sans);font-size:0.8rem;">CHRISTIAN READING</strong><br>
+            <span style="font-size:0.95rem;">${d.christian}</span>
+          </div>
+          <div style="background:#fefce8;padding:1rem;border-radius:8px;">
+            <strong style="color:#854d0e;font-family:var(--sans);font-size:0.8rem;">LDS READING</strong><br>
+            <span style="font-size:0.95rem;">${d.lds}</span>
+          </div>
+        </div>
+        <div class="citation-meta" style="font-size:0.8rem;">${d.sources}</div>
+      `;
+      overlay.classList.add('open');
+      sheet.classList.add('open');
+    }
+
+    function closeSheet() {
+      document.getElementById('sheet-overlay').classList.remove('open');
+      document.getElementById('footnote-sheet').classList.remove('open');
+    }
+
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') closeSheet();
+    });
+  </script>
+</body>
+</html>

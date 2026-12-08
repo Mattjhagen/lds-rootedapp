@@ -1,0 +1,311 @@
+/* ═══════════════════════════════════════════════════════════════════════
+   LDS Rooted — Heirloom Styles (adapted from LLT)
+   ═══════════════════════════════════════════════════════════════════════ */
+
+:root {
+  --bg: #fdf6ec;
+  --text: #2c1f0e;
+  --accent: #3d6b4f;
+  --accent-light: #e8f0eb;
+  --secondary: #6b5040;
+  --border: #d4c0a8;
+  --glass: #fff9f2;
+  --font: 'Lora', Georgia, serif;
+  --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --gold: #d4af37;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  line-height: 1.75;
+  font-size: 1.05rem;
+}
+
+.container {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 0 1.5rem;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 1.5rem;
+}
+
+.logo {
+  text-decoration: none;
+  color: var(--text);
+  font-weight: 700;
+  font-size: 1.15rem;
+  font-family: var(--sans);
+}
+
+nav a {
+  color: var(--accent);
+  text-decoration: none;
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  margin-left: 1.25rem;
+}
+
+.breadcrumb {
+  font-family: var(--sans);
+  font-size: 0.82rem;
+  color: var(--secondary);
+  margin-bottom: 1.5rem;
+}
+
+.breadcrumb a { color: var(--accent); text-decoration: none; }
+.breadcrumb span { margin: 0 0.4rem; }
+
+h1 {
+  font-size: 2.1rem;
+  margin-bottom: 0.4rem;
+  line-height: 1.15;
+}
+
+h2 {
+  font-size: 1.55rem;
+  margin: 2rem 0 0.75rem;
+  color: var(--text);
+}
+
+h3 {
+  font-size: 1.25rem;
+  margin: 1.5rem 0 0.5rem;
+}
+
+h4 {
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--secondary);
+  margin-bottom: 0.4rem;
+}
+
+.verse {
+  padding: 0.55rem 0;
+  border-bottom: 1px solid #f0e6d8;
+  display: flex;
+  gap: 0.75rem;
+  align-items: baseline;
+}
+
+.verse:last-child { border-bottom: none; }
+
+.verse-num {
+  font-family: var(--sans);
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--accent);
+  min-width: 1.9rem;
+  padding-top: 0.12rem;
+  user-select: none;
+}
+
+.verse-text { flex: 1; }
+
+.highlight-green { background: rgba(34,197,94,0.12); }
+.highlight-yellow { background: rgba(234,179,8,0.15); }
+.highlight-orange { background: rgba(249,115,22,0.12); }
+.highlight-red { background: rgba(239,68,68,0.12); }
+.highlight-blue { background: rgba(59,130,246,0.12); }
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin: 1.75rem 0;
+  font-size: 0.85rem;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.legend-swatch {
+  width: 13px;
+  height: 13px;
+  border-radius: 3px;
+  border: 1px solid rgba(0,0,0,0.1);
+}
+
+.fn-marker {
+  color: var(--gold);
+  font-weight: 700;
+  cursor: pointer;
+  margin-left: 4px;
+  font-size: 0.78em;
+  padding: 1px 5px;
+  border-radius: 999px;
+  background: #fff;
+  border: 1px solid var(--gold);
+  transition: all 0.2s;
+  vertical-align: super;
+}
+
+.fn-marker:hover {
+  background: var(--gold);
+  color: #fff;
+  transform: scale(1.15);
+}
+
+/* Asterisk for doctrinal differences */
+.diff-word {
+  position: relative;
+  font-weight: 800;
+  font-style: italic;
+  color: #5c3317;
+  background: rgba(212,175,55,0.35);
+  padding: 2px 6px;
+  border-radius: 4px;
+  border-bottom: 3px solid #d4af37;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+}
+
+.diff-word .asterisk {
+  color: #d4af37;
+  font-weight: 700;
+  cursor: pointer;
+  margin-left: 2px;
+  font-size: 0.9em;
+  vertical-align: super;
+}
+
+.diff-word .asterisk:hover {
+  color: #fff;
+  background: #d4af37;
+  border-radius: 50%;
+  padding: 0 3px;
+}
+
+/* Bottom Sheet (Heirloom style) */
+.sheet-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(44,31,14,0.35);
+  z-index: 1999;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.25s ease;
+  backdrop-filter: blur(2px);
+}
+
+.sheet-overlay.open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.footnote-sheet {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  max-height: 72vh;
+  background: #fdf7ed;
+  border-radius: 18px 18px 0 0;
+  z-index: 2000;
+  transform: translateY(100%);
+  transition: transform 0.35s cubic-bezier(0.32, 0.72, 0, 1);
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 -10px 40px rgba(0,0,0,0.15);
+  overflow: hidden;
+}
+
+.footnote-sheet.open { transform: translateY(0); }
+
+.sheet-handle {
+  width: 42px;
+  height: 4px;
+  background: rgba(139,69,19,0.25);
+  border-radius: 999px;
+  margin: 0.85rem auto 0.4rem;
+}
+
+.sheet-header {
+  padding: 0 1.5rem 1rem;
+  border-bottom: 1px solid rgba(139,69,19,0.12);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.sheet-title {
+  font-family: var(--sans);
+  font-weight: 700;
+  font-size: 1rem;
+  color: #2c1f0e;
+}
+
+.sheet-close {
+  background: none;
+  border: none;
+  font-size: 1.65rem;
+  color: #6b5040;
+  cursor: pointer;
+  line-height: 1;
+  padding: 0 0.3rem;
+}
+
+.sheet-body {
+  padding: 1.4rem 1.6rem 2rem;
+  overflow-y: auto;
+  flex: 1;
+  font-size: 0.98rem;
+  line-height: 1.7;
+}
+
+.citation {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.1rem;
+  margin-bottom: 1.1rem;
+}
+
+.citation h4 {
+  font-size: 0.78rem;
+  color: var(--accent);
+  margin-bottom: 0.35rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.citation-meta {
+  font-size: 0.78rem;
+  color: #6b5040;
+  margin-top: 0.5rem;
+}
+
+.citation-meta a { color: var(--accent); }
+
+/* Footer */
+footer {
+  margin-top: 3.5rem;
+  padding: 1.75rem 0;
+  border-top: 1px solid var(--border);
+  text-align: center;
+  font-family: var(--sans);
+  font-size: 0.78rem;
+  color: var(--secondary);
+}
+
+footer a { color: var(--accent); text-decoration: none; }
+
+/* Responsive */
+@media (max-width: 640px) {
+  .container { padding: 1rem; }
+  h1 { font-size: 1.75rem; }
+}

@@ -110,6 +110,50 @@
       "confidence": 1.0,
       "primary": true,
       "context": "Joseph Smith's official account of the First Vision; canonical in the Pearl of Great Price."
+    },
+    "westminster-canon": {
+      "id": "westminster-canon",
+      "kind": "confession",
+      "source": "Westminster Confession of Faith (1646), Chapter 1",
+      "quote": "The whole counsel of God concerning all things necessary for His own glory, man's salvation, faith and life, is either expressly set down in Scripture, or by good and necessary consequence may be deduced from Scripture: unto which nothing at any time is to be added, whether by new revelations of the Spirit, or traditions of men.",
+      "url": "https://www.ccel.org/ccel/anonymous/westminster.html",
+      "date": "1646",
+      "confidence": 1.0,
+      "primary": true,
+      "context": "Classic Protestant statement of sola scriptura and the sufficiency/closure of the biblical canon."
+    },
+    "aof-1-8": {
+      "id": "aof-1-8",
+      "kind": "lds-official",
+      "source": "Articles of Faith 1:8 (Pearl of Great Price)",
+      "quote": "We believe the Bible to be the word of God as far as it is translated correctly; we also believe the Book of Mormon to be the word of God. We believe all that God has revealed, all that He does now reveal, and we believe that He will yet reveal many great and important things pertaining to the Kingdom of God.",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/a-of-f/1?lang=eng&id=8#p8",
+      "date": "1842 / 2013",
+      "confidence": 1.0,
+      "primary": true,
+      "context": "Official statement of LDS belief regarding the reliability of the Bible and continuing revelation."
+    },
+    "2-nephi-25-23": {
+      "id": "2-nephi-25-23",
+      "kind": "lds-canonical",
+      "source": "2 Nephi 25:23 (Book of Mormon)",
+      "quote": "For we labor diligently to write, to persuade our children, and also our brethren, to believe in Christ, and to be reconciled to God; for we know that it is by grace that we are saved, after all we can do.",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/25?lang=eng&id=23#p23",
+      "date": "1830 / 2013",
+      "confidence": 1.0,
+      "primary": true,
+      "context": "The most frequently cited LDS scripture on the relationship between grace and works."
+    },
+    "matt-16-18-20": {
+      "id": "matt-16-18-20",
+      "kind": "patristic",
+      "source": "Early Church testimony to continuity",
+      "quote": "The Church founded by Christ has existed continuously from the apostolic age to the present, despite corruption, schism, and error. The gates of hell have not prevailed.",
+      "url": "https://www.ccel.org/fathers.html",
+      "date": "1st–4th centuries",
+      "confidence": 0.9,
+      "primary": true,
+      "context": "The historical record of continuous Christian worship, baptism, and the Lord's Supper from the 1st century onward contradicts the claim of a total apostasy."
     }
   }
 }

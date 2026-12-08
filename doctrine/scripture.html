@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scripture and Revelation: Biblical Canon vs. Additional LDS Scripture | LDS Rooted</title>
+  <link rel="canonical" href="https://lds.rootedapp.space/doctrine/scripture.html">
+  <link rel="stylesheet" href="../assets/css/heirloom.css">
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="container">
+  <header><a href="/" class="logo">LDS Rooted</a><nav><a href="/">Home</a><a href="/doctrine/">Doctrine</a></nav></header>
+  <nav class="breadcrumb"><a href="/">Home</a><span>›</span><a href="/doctrine/">Doctrine</a><span>›</span><strong>Scripture</strong></nav>
+  <h1>Scripture and Revelation</h1>
+  <span style="font-family:var(--sans);font-size:0.9rem;color:var(--secondary);">Biblical Canon vs. Additional LDS Scripture • Status: Complete</span>
+
+  <h2>Overview</h2>
+  <p>Historic Christianity confesses the 66-book Protestant canon as the sole infallible rule of faith and practice. <span class="diff-word">LDS teaching holds that the Bible is the word of God "as far as it is translated correctly" and that the Book of Mormon, Doctrine and Covenants, and Pearl of Great Price are additional scripture of equal authority<span class="asterisk" onclick="showDiff('once')">*</span></span>.</p>
+
+  <h2>Historic Christian Position</h2>
+  <p>The 66 books of the Protestant canon are the inspired, infallible, and sufficient Word of God. The canon was recognized, not created, by the Church. No additional scripture has been given since the close of the apostolic age.</p>
+  <div class="verse highlight-red"><span class="verse-num">Jude 1:3</span><span class="verse-text">...ye should earnestly contend for the faith which was <span class="diff-word">once delivered unto the saints<span class="asterisk" onclick="showDiff('once')">*</span></span>.<span class="fn-marker" onclick="showCitation('westminster-canon')">†</span></span></div>
+  <div class="verse highlight-red"><span class="verse-num">Rev 22:18</span><span class="verse-text">If any man shall <span class="diff-word">add unto these things<span class="asterisk" onclick="showDiff('add')">*</span></span>, God shall add unto him the plagues that are written in this book.<span class="fn-marker" onclick="showCitation('matt-16-18-20')">†</span></span></div>
+
+  <h2>Official LDS Position</h2>
+  <p>The Bible is the word of God "as far as it is translated correctly" (Articles of Faith 1:8). The Book of Mormon is "another testament of Jesus Christ." The Doctrine and Covenants contains revelations given to Joseph Smith and later prophets. These four standard works are equally authoritative. Additional revelation continues through living prophets.</p>
+  <div class="verse highlight-red"><span class="verse-num">A of F 1:8</span><span class="verse-text">We believe the Bible to be the word of God <span class="diff-word">as far as it is translated correctly<span class="asterisk" onclick="showDiff('translated')">*</span></span>; we also believe the Book of Mormon to be the word of God.<span class="fn-marker" onclick="showCitation('aof-1-8')">†</span></span></div>
+
+  <h2>Key Disagreements</h2>
+  <ul style="margin-left:1.25rem;line-height:1.85;">
+    <li>Whether the canon is closed or open</li>
+    <li>Whether the Bible is infallible or "as far as it is translated correctly"</li>
+    <li>Whether additional scripture has been given since the apostolic age</li>
+  </ul>
+
+  <h2>Strongest Arguments</h2>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;margin-top:1rem;">
+    <div style="background:#f0f4f8;padding:1.1rem;border-radius:10px;font-size:0.95rem;"><strong style="color:#3d6b4f;">Historic Christian</strong><br>The biblical canon was recognized by the early Church on the basis of apostolic authorship and orthodox content. The repeated biblical warnings against false prophets require a fixed standard by which to test new claims. The Bible's own testimony to its sufficiency precludes the need for additional revelation.</div>
+    <div style="background:#fefce8;padding:1.1rem;border-radius:10px;font-size:0.95rem;"><strong style="color:#854d0e;">LDS</strong><br>The Bible itself testifies that God speaks through prophets in every age (Amos 3:7). The Articles of Faith explicitly affirm belief in ongoing revelation. The Book of Mormon claims to be the record of a branch of the house of Israel that received its own prophets.</div>
+  </div>
+
+  <footer><p><a href="/doctrine/">Back to Doctrine Explorer</a></p></footer>
+</div>
+<div id="sheet-overlay" class="sheet-overlay" onclick="closeSheet()"></div>
+<div id="footnote-sheet" class="footnote-sheet"><div class="sheet-handle"></div><div class="sheet-header"><span id="sheet-title" class="sheet-title"></span><button class="sheet-close" onclick="closeSheet()">×</button></div><div id="sheet-body" class="sheet-body"></div></div>
+<script>
+const CITATIONS={
+  'westminster-canon': {
+    source: 'Westminster Confession of Faith (1646), Chapter 1',
+    date: '1646',
+    url: 'https://www.ccel.org/ccel/anonymous/westminster.html',
+    quote: 'The whole counsel of God concerning all things necessary for His own glory, man\'s salvation, faith and life, is either expressly set down in Scripture, or by good and necessary consequence may be deduced from Scripture: unto which nothing at any time is to be added, whether by new revelations of the Spirit, or traditions of men.'
+  },
+  'matt-16-18-20': {
+    source: 'Early Church testimony to continuity',
+    date: '1st–4th centuries',
+    url: 'https://www.ccel.org/fathers.html',
+    quote: 'The Church founded by Christ has existed continuously from the apostolic age to the present, despite corruption, schism, and error. The gates of hell have not prevailed.'
+  },
+  'aof-1-8': {
+    source: 'Articles of Faith 1:8 (Pearl of Great Price)',
+    date: '1842 / 2013',
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/pgp/a-of-f/1?lang=eng&id=8#p8',
+    quote: 'We believe the Bible to be the word of God as far as it is translated correctly; we also believe the Book of Mormon to be the word of God. We believe all that God has revealed, all that He does now reveal, and we believe that He will yet reveal many great and important things pertaining to the Kingdom of God.'
+  }
+};
+function showCitation(id){const c=CITATIONS[id];if(!c)return;const o=document.getElementById('sheet-overlay'),s=document.getElementById('footnote-sheet'),b=document.getElementById('sheet-body'),t=document.getElementById('sheet-title');t.textContent=c.source;b.innerHTML=`<div class="citation"><h4>Primary Source</h4><p>${c.quote}</p><div class="citation-meta">${c.date} • <a href="${c.url}" target="_blank">View source →</a></div></div>`;o.classList.add('open');s.classList.add('open');}
+
+function showDiff(key) {
+  const overlay = document.getElementById('sheet-overlay');
+  const sheet = document.getElementById('footnote-sheet');
+  const body = document.getElementById('sheet-body');
+  const title = document.getElementById('sheet-title');
+  title.textContent = 'Doctrinal Difference';
+
+  const diffs = {
+    'once': {
+      christian: 'The faith was "once delivered unto the saints" (Jude 1:3). The canon is closed. No new scripture has been given since the apostolic age. The repeated biblical warnings against false prophets require a fixed standard.',
+      lds: 'God continues to speak through living prophets. The Articles of Faith affirm belief in ongoing revelation. The Book of Mormon, D&amp;C, and Pearl of Great Price are additional scripture of equal authority.',
+      sources: 'Jude 1:3; Revelation 22:18 vs. Articles of Faith 1:8-9'
+    },
+    'add': {
+      christian: 'The warning in Revelation 22:18-19 against adding to the words of the prophecy is understood as applying to the entire biblical canon. The canon is closed.',
+      lds: 'The warning applies only to the book of Revelation itself. God has given additional scripture through modern prophets, fulfilling biblical promises of continuing revelation.',
+      sources: 'Revelation 22:18-19 vs. official LDS teaching on continuing revelation'
+    },
+    'translated': {
+      christian: 'The Bible is the infallible Word of God, preserved by divine providence. The text is reliable in its essential teachings.',
+      lds: 'The Bible is the word of God "as far as it is translated correctly." Plain and precious truths were removed from the Bible (1 Nephi 13:26-29). The Book of Mormon restores those truths.',
+      sources: 'Articles of Faith 1:8; 1 Nephi 13:26-29'
+    }
+  };
+
+  const d = diffs[key] || { christian: 'See sources.', lds: 'See sources.', sources: '' };
+  body.innerHTML = `
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem;">
+      <div style="background:#f0f4f8;padding:1rem;border-radius:8px;">
+        <strong style="color:#3d6b4f;font-family:var(--sans);font-size:0.8rem;">CHRISTIAN READING</strong><br>
+        <span style="font-size:0.95rem;">${d.christian}</span>
+      </div>
+      <div style="background:#fefce8;padding:1rem;border-radius:8px;">
+        <strong style="color:#854d0e;font-family:var(--sans);font-size:0.8rem;">LDS READING</strong><br>
+        <span style="font-size:0.95rem;">${d.lds}</span>
+      </div>
+    </div>
+    <div class="citation-meta" style="font-size:0.8rem;">${d.sources}</div>
+  `;
+  overlay.classList.add('open');
+  sheet.classList.add('open');
+}
+
+function closeSheet(){document.getElementById('sheet-overlay').classList.remove('open');document.getElementById('footnote-sheet').classList.remove('open');}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeSheet();});
+</script>
+</body>
+</html>

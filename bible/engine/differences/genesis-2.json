@@ -1,0 +1,18 @@
+{
+  "book": "Genesis",
+  "chapter": 2,
+  "differences": [
+    {
+      "verse": 7,
+      "highlight_words": ["breathed into his nostrils the breath of life"],
+      "type": "interpret",
+      "color": "yellow",
+      "explanation": {
+        "christian": "God breathing life into man is the moment the soul is created and the image of God is imparted.",
+        "lds": "This is seen as the premortal spirit entering the body, making man a 'living soul' (spirit + body).",
+        "sources": "Abraham 5:7; D&C 88:15"
+      }
+    }
+  ],
+  "commentary": "Genesis 2 gives a more detailed account of the creation of man. The key LDS emphasis is on the premortal existence and the union of spirit and body."
+}
