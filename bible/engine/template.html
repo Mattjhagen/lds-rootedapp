@@ -39,6 +39,12 @@
     <h1>{{BOOK}} {{CHAPTER}}</h1>
     <span style="font-family:var(--sans);font-size:0.9rem;color:var(--secondary);">{{BOOK_LONG}} • Side-by-Side Comparison</span>
 
+    <div class="ch-nav">
+      <a href="/bible/{{BOOK_SLUG}}/{{PREV_CHAPTER}}/">← {{BOOK}} {{PREV_CHAPTER}}</a>
+      <span class="center">{{BOOK}} · Chapter {{CHAPTER}} of {{TOTAL_CHAPTERS}}</span>
+      <a href="/bible/{{BOOK_SLUG}}/{{NEXT_CHAPTER}}/">{{BOOK}} {{NEXT_CHAPTER}} →</a>
+    </div>
+
     <div class="commentary">
       <strong>System Commentary — {{BOOK}} {{CHAPTER}}</strong><br>
       {{COMMENTARY}}
